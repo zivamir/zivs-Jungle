@@ -1,0 +1,107 @@
+body {
+  text-align: center;
+  background-color: #EEEEEE;
+}
+
+h1 {
+  font-size: 5rem;
+  color: #222222;
+  font-family: "Rubik Bubbles", cursive;
+}
+
+.pressed{
+  box-shadow: 0 3px 4px 0 #222222;
+  opacity: 0.5;
+}
+
+.lion {
+  background-image: url("./images/lions.jpeg");
+  background-size: cover;
+}
+
+.zebra {
+  background-image: url("./images/zebra.jpeg");
+  background-size: cover;
+}
+
+.girrafe {
+  background-image: url("./images/girrafe.png");
+  background-size: cover;
+}
+
+.birds {
+  background-image: url("./images/bird.png");
+  background-size: cover;
+}
+
+.dog {
+  background-image: url("./images/dog.jpeg");
+  background-size: cover;
+}
+
+.cat {
+  background-image: url("./images/cat.jpeg");
+  background-size: cover;
+}
+
+.shark {
+  background-image: url("./images/shark.jpg");
+  background-size: cover;
+}
+
+.set {
+  margin: 10% auto;
+}
+
+.card {
+  display: inline-block;
+  margin: 10px;
+}
+
+.animal {
+  outline: none;
+  border: 10px solid black;
+  border-radius: 15px;
+  display: block;
+  width: 220px;
+  height: 220px;
+  background-color: white;
+  background-position: center;
+}
+
+/* name button under each picture */
+.name {
+  display: block;
+  width: 220px;
+  margin-top: 8px;
+  padding: 8px 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white;
+  background-color: black;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.name:hover {
+  background-color: #444444;
+}
+
+/* small screens (phones) */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  .animal {
+    width: 150px;
+    height: 150px;
+    border-width: 6px;
+  }
+
+  .name {
+    width: 150px;
+    font-size: 1.1rem;
+  }
+}
